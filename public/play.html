@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>SCREAM RACE</title><link rel="stylesheet" href="/style.css"></head>
+<body class="phone-body">
+<button id="fullscreen" class="fullscreen-btn" type="button">⛶ ПОЛНЫЙ ЭКРАН</button>
+<main class="screen">
+  <div id="join" class="phone-card">
+    <div class="brand phone-brand">SCREAM RACE</div>
+    <div class="room-pill">КОМНАТА: <span id="room">—</span></div>
+    <input id="name" class="input" maxlength="18" placeholder="ТВОЁ ИМЯ" autocomplete="name">
+    <button id="joinBtn" class="join-btn">ВОЙТИ В ИГРУ</button><div id="err" class="error"></div>
+    <div class="phone-footer">by: @mansflow.kz</div>
+  </div>
+  <div id="micSetup" class="phone-card hidden">
+    <div class="brand phone-brand">SCREAM RACE</div>
+    <div class="wait">ПРИВЕТ, <span id="helloMic"></span>!</div>
+    <p class="mic-instruction">Перед началом гонки нажми кнопку и разреши доступ к микрофону.</p>
+    <button id="micBtn" class="join-btn">РАЗРЕШИТЬ МИКРОФОН</button>
+    <div id="micSetupStatus" class="error"></div>
+    <div class="phone-footer">by: @mansflow.kz</div>
+  </div>
+  <div id="wait" class="phone-card hidden">
+    <div class="brand phone-brand">SCREAM RACE</div>
+    <div class="wait">ГОТОВ, <span id="hello"></span>!<br><br>МИКРОФОН ПОДКЛЮЧЁН<br><br>ЖДИ НАЧАЛА ГОНКИ</div>
+    <div class="phone-footer">by: @mansflow.kz</div>
+  </div>
+  <div id="control" class="phone-card hidden control">
+    <div class="brand phone-brand">SCREAM RACE</div><div id="count" class="count"></div>
+    <div class="scream">КРИЧИ!</div><div class="micstatus">МИКРОФОН ГОТОВ</div>
+    <div class="micbar"><span id="bar"></span></div><div class="phone-footer">by: @mansflow.kz</div>
+  </div>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="/play.js"></script>
+</body></html>

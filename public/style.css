@@ -1,0 +1,34 @@
+:root{font-family:Arial,Helvetica,sans-serif;color:#fff;background:#070a10}*{box-sizing:border-box}
+html,body{margin:0;width:100%;min-height:100%;background:radial-gradient(circle at 50% 15%,#182235 0,#090c13 45%,#040507 100%);overflow-x:hidden}button{font:inherit}
+.screen{min-height:100vh;min-height:100dvh;padding:clamp(14px,2vw,28px);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.brand{font-size:clamp(38px,6vw,86px);font-weight:1000;letter-spacing:.08em;line-height:.95;text-align:center}.brand-sub{margin-top:8px;color:#aeb8c9;font-size:clamp(12px,1.35vw,20px);font-weight:800;letter-spacing:.22em}
+.qr-wrap{margin:12px 0 8px;padding:8px;background:#fff;border-radius:14px}.qr-wrap img{display:block;width:min(20vh,190px);height:min(20vh,190px);max-width:44vw}
+.room-label{font-size:clamp(14px,1.4vw,20px);font-weight:800;letter-spacing:.05em}.room-label strong{font-size:1.2em}
+.players{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px;width:min(1600px,96vw);max-height:36vh;overflow:auto;margin:8px 0;padding:2px}
+.player-row{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;min-height:20px;padding:1px 7px;background:rgba(20,27,41,.55);border-radius:4px;font-size:clamp(10px,.8vw,13px)}
+.player-row b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.player-row span{font-size:9px;font-weight:900;white-space:nowrap;color:#7d8aa0}.player-row .ready{color:#8ee6a5}
+.empty{color:#8e9bb0;font-weight:900;text-align:center;padding:10px}
+.main-btn{border:0;border-radius:12px;padding:12px 34px;background:#fff;color:#070a10;font-size:clamp(16px,1.8vw,22px);font-weight:1000;cursor:pointer}.main-btn:disabled{opacity:.3;cursor:not-allowed}
+.fullscreen-btn{position:fixed;z-index:1000;top:10px;right:10px;border:1px solid #3b475d;background:rgba(9,12,18,.8);color:#fff;border-radius:9px;padding:7px 10px;font-size:12px;font-weight:900;cursor:pointer}
+.watermark{position:fixed;z-index:999;bottom:7px;left:50%;transform:translateX(-50%);font-size:clamp(11px,1vw,16px);font-weight:900;letter-spacing:.05em;color:#fff;text-shadow:0 2px 8px #000;white-space:nowrap}
+.host-login{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin:8px}.host-login label{font-weight:900}.pin-input{width:145px;padding:11px;border:1px solid #526079;border-radius:10px;background:#0c1119;color:#fff;font-size:17px;text-align:center;letter-spacing:.18em}.host-message{width:100%;text-align:center;color:#ff9999;font-weight:800;min-height:18px}
+.race-screen{justify-content:flex-start;padding:48px 14px 28px;min-height:100vh}
+.race-title{font-size:clamp(24px,3vw,42px);font-weight:1000;letter-spacing:.12em;text-align:center}
+.race-info{font-size:clamp(9px,.9vw,13px);color:#9eabc0;font-weight:900;letter-spacing:.1em;margin:5px 0 12px;text-align:center}
+.track-wrap{width:min(1900px,99vw);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 14px;align-content:start;margin:auto}
+.racer{height:clamp(17px,2.15vh,23px);display:flex;align-items:center;gap:5px;min-width:0;padding:0 3px;border-bottom:1px solid rgba(255,255,255,.055)}
+.racer-label{width:clamp(64px,7vw,105px);flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:clamp(8px,.68vw,11px);font-weight:800;color:#e8edf6}
+.racer-line{height:3px;flex:1;position:relative;background:#273244;border-radius:4px;overflow:hidden}
+.racer-line i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7ee8fa,#fff);border-radius:4px;box-shadow:0 0 5px rgba(126,232,250,.65)}
+.result-screen .brand{margin-bottom:12px}.winner-name{font-size:clamp(38px,8vw,120px);font-weight:1000;text-align:center;margin:18px 0 30px}
+.hidden{display:none!important}.phone-body{min-height:100dvh}
+.phone-card{width:min(520px,92vw);margin:auto;background:rgba(18,24,36,.95);border:1px solid #364257;border-radius:24px;padding:26px}
+.phone-brand{font-size:42px!important;margin-bottom:16px}.room-pill{color:#aab5c6;font-weight:900;margin-bottom:20px}
+.input{width:100%;padding:16px;border-radius:13px;border:1px solid #465268;background:#0c1119;color:#fff;font-size:19px;outline:none}
+.join-btn{width:100%;margin-top:12px;padding:16px;border:0;border-radius:13px;font-weight:1000;font-size:18px;cursor:pointer}.join-btn:disabled{opacity:.5}
+.error{color:#ff8e8e;font-weight:800;min-height:22px;margin-top:10px}.wait{font-size:22px;font-weight:1000;text-align:center}.mic-instruction{text-align:center;color:#b9c4d5;font-weight:700;line-height:1.5}
+.control{text-align:center}.count{font-size:28vw;font-weight:1000;line-height:1}.micstatus{font-weight:900;margin:14px}.micbar{height:18px;background:#1d2635;border-radius:99px;overflow:hidden}.micbar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#fff,#aebbd0);transition:width .1s}
+.scream{font-size:clamp(42px,12vw,100px);font-weight:1000;letter-spacing:.08em;margin:20px 0}.phone-footer{margin-top:22px;text-align:center;color:#fff;font-weight:900}
+@media(max-width:900px){.track-wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.players{max-height:36vh}}
+@media(max-width:560px){.players{grid-template-columns:1fr;max-height:34vh}.track-wrap{grid-template-columns:1fr}.racer{height:19px}.racer-label{width:105px}.fullscreen-btn{font-size:11px}.qr-wrap img{width:min(40vw,175px);height:min(40vw,175px)}}
+@media(min-height:1000px){.players{max-height:40vh}}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>SCREAM RACE</title><link rel="stylesheet" href="/style.css"></head>
+<body class="host-body">
+<button id="fullscreen" class="fullscreen-btn" type="button">⛶ ПОЛНЫЙ ЭКРАН</button>
+<main class="screen lobby-screen">
+  <div class="brand">SCREAM RACE</div><div class="brand-sub">ГОНКА НА ГРОМКОСТЬ</div>
+  <div class="qr-wrap"><img id="qr" alt="QR-код для подключения"></div>
+  <div class="room-label">КОД КОМНАТЫ: <strong id="code">—</strong></div>
+  <div class="room-label" id="playerCount">0 УЧАСТНИКОВ</div>
+  <section class="players" id="players"><div class="empty">ОЖИДАНИЕ ИГРОКОВ…</div></section>
+  <section id="hostLogin" class="host-login hidden">
+    <label for="hostPinInput">PIN ведущего</label>
+    <input id="hostPinInput" class="pin-input" type="password" inputmode="numeric" maxlength="12" placeholder="ВВЕДИ PIN">
+    <button id="hostLoginBtn" class="main-btn">ВОЙТИ КАК ВЕДУЩИЙ</button>
+    <div id="hostMessage" class="host-message"></div>
+  </section>
+  <section id="hostControls" class="hidden"><button id="start" class="main-btn" disabled>СТАРТ ГОНКИ</button></section>
+</main>
+<div class="watermark">by: @mansflow.kz</div>
+<script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
